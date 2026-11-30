@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ba51f210cd63e074c009aa167173cfee35a44fe1
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '40347'
+source-wordcount: '40424'
 ht-degree: 55%
 ---
 # Notas de versão do Adobe Learning Manager
@@ -20,7 +20,7 @@ ht-degree: 55%
   <tr>
    <td><img src="assets/cp-prime-appicon-88x84.png"></td>
    <td>
-    <p><a href="https://business.adobe.com/br/products/learning-manager/adobe-learning-manager.html">Adobe Learning Manager</a> was launched in August 2015. As part of our continuous improvement efforts to enhance the product, we have been rolling out regular updates. Read on to know the features enhanced/issues fixed in update releases.<br></p></td>
+    <p><a href="https://business.adobe.com/products/learning-manager/adobe-learning-manager.html">Adobe Learning Manager</a> was launched in August 2015. As part of our continuous improvement efforts to enhance the product, we have been rolling out regular updates. Read on to know the features enhanced/issues fixed in update releases.<br></p></td>
   </tr>
  </tbody>
 </table>
@@ -64,6 +64,10 @@ O Live Hub agora oferece suporte a sessões de até 5.000 participantes, legenda
 **Servidor do Protocolo de Contexto Modelo para o Assistente de Aluno:** os alunos podem acessar o Learning Manager a partir de ferramentas que já usam, como ChatGPT, Claude e agentes personalizados, por meio de um servidor MCP (Protocolo de Contexto Modelo). Os administradores configuram o servidor no aplicativo do administrador de integração. Ele fornece pesquisa, inscrições em listas, obtenção de objeto de aprendizado, obtenção do perfil do usuário, resposta a perguntas de conteúdo de aprendizado e recursos personalizados do Caminho de aprendizado.
 
 [Saiba mais](/help/migrated/integration-admin/feature-summary/configure-alm-mcp-server.md)
+
+**O suporte de LTI para NRPS:** o Adobe Learning Manager agora lê atributos personalizados do aluno por meio do ponto de extremidade opcional Nomes e Serviços de Provisionamento de Função da Interoperabilidade das Ferramentas de Aprendizado. Ele também os lê a partir da solicitação de inicialização. Atributos como país ou cidade são armazenados em campos de perfil agrupáveis. Os parâmetros de inicialização precisam de um prefixo obrigatório para que o Adobe Learning Manager os reconheça. Alguns sistemas de aprendizado, como o Moodle, não oferecem suporte a esse ponto de extremidade. Saiba mais na documentação de integração.
+
+[Saiba mais](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 **Criador de e-mail para cursos e instâncias:** A experiência completa do Criador de e-mail agora está disponível para e-mails no nível do curso e da instância. Os administradores definem layouts e modelos de contas, e os autores personalizam os e-mails do curso e da instância enquanto herdam o layout e a formatação. Um modelo é vinculado ao layout mais próximo disponível, e você pode desvincular um modelo para editá-lo de forma independente. As configurações de **Banner** e **Assinatura** foram movidas da guia **Configurações**, que foi removida, para o **Layout global**. Se o E-mail Builder já estiver ativado para sua conta, você receberá essas alterações automaticamente.
 
@@ -320,7 +324,7 @@ Somente a linha de cabeçalho é afetada; os dados do local subjacente no arquiv
 **O professor não pode ingressar na Sala de Aula Virtual entre módulos**
 Os professores não podem ingressar na sala de aula virtual ao tentar entrar em uma sala fora do horário agendado de seu módulo de curso atribuído.
 
-O Adobe Learning Manager usa uma única sala de aula virtual para todos os módulos de um curso. Quando um professor inicia a sala, a sessão é associada ao módulo vinculado ao URL de ingresso desse professor. Qualquer solicitação de associação subsequente deve corresponder ao módulo ativo associado à sala. Se outro professor tentar participar usando o link de ingresso de um módulo diferente enquanto um módulo diferente estiver ativo, o acesso à sala será negado. Somente um módulo pode estar ativo na sala compartilhada por vez.
+O Adobe Learning Manager usa uma única sala de aula virtual para todos os módulos de um curso. Quando um professor inicia a sala, a sessão é associada ao módulo vinculado ao URL de ingresso desse professor. Qualquer solicitação de associação subsequente deve corresponder ao módulo ativo associado à sala. Se outro professor tentar ingressar usando o link de ingresso de um módulo diferente enquanto um módulo diferente estiver ativo, o acesso à sala será negado. Somente um módulo pode estar ativo na sala compartilhada por vez.
 
 Esse comportamento é esperado na versão atual. As melhorias para permitir que os professores do curso ingressem na sala independentemente do módulo ativo estão planejadas para uma versão futura.
 
@@ -1070,7 +1074,7 @@ Consulte este [artigo](/help/migrated/learners/feature-summary/fluidic-player.md
 
 * Correção de um problema em que os alunos que tinham concluído um curso viam uma tela em branco ao revisitá-lo após o módulo de conteúdo ter sido atualizado para uma nova versão.
 
-Além disso, para obter detalhes sobre as próximas alterações no Adobe Learning Manager, consulte este [artigo](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/introduction/upcoming-changes-in-adobe-learning-manager).
+Além disso, para obter detalhes sobre as próximas alterações no Adobe Learning Manager, consulte este [artigo](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/upcoming-changes-in-adobe-learning-manager).
 
 +++
 
@@ -2550,7 +2554,7 @@ Nesta atualização, o aluno pode carregar ativos como comprovante de conclusão
 
 O aluno pode abrir um certificado externo e carregar ativos, tais como pdf, texto ou arquivos de imagem.
 
-Para obter mais informações, consulte [***Carregar ativos no certificado externo***](../learners/feature-summary/ipad-android-tablet-users.md#externalcert).**&#x200B;**
+Para obter mais informações, consulte [***Carregar ativos no certificado externo***](../learners/feature-summary/ipad-android-tablet-users.md#externalcert).****
 
 ### Problemas corrigidos nesta versão {#issuesfixedinthisrelease}
 
@@ -2928,7 +2932,7 @@ Data de lançamento: 20 de junho de 2019
 
 **Curadoria automática de conteúdo**
 
-O aprendizado social permite dois métodos de curadoria do conteúdo publicado pelos alunos: **Sem curadoria** e **Curadoria manual**. Nesta versão, o Adobe Learning Manager aprimora o aprendizado social com recursos de curadoria automática por IA. Depois de publicado, o conteúdo é analisado para identificar se o conteúdo corresponde à habilidade atribuída. De acordo com a pontuação de confiança, o conteúdo pode ser publicado ou enviado para curadoria manual. Para obter mais informações, consulte *[**&#x200B; Curadoria assistida automaticamente &#x200B;**](../administrators/feature-summary/social-learning-configurations-as-an-admin.md#autocuration)**.***
+O aprendizado social permite dois métodos de curadoria do conteúdo publicado pelos alunos: **Sem curadoria** e **Curadoria manual**. Nesta versão, o Adobe Learning Manager aprimora o aprendizado social com recursos de curadoria automática por IA. Depois de publicado, o conteúdo é analisado para identificar se o conteúdo corresponde à habilidade atribuída. De acordo com a pontuação de confiança, o conteúdo pode ser publicado ou enviado para curadoria manual. Para obter mais informações, consulte *[** Curadoria assistida automaticamente **](../administrators/feature-summary/social-learning-configurations-as-an-admin.md#autocuration)**.***
 
 **Mapear habilidades com domínios de habilidades**
 
@@ -3554,7 +3558,7 @@ Data de lançamento: 06 de dezembro de 2016.
 
 ### Aprimoramento {#enhancement}
 
-Como parte desta atualização, o Learning Manager fornece um ponto final <!-- [PATCH/users/{id}](<https://learningmanager.adobe.com/docs/Learning>Managerapi/v1/#!/user/patch_users_id) --> para atualizar os usuários em um aplicativo. Você pode acessar esse ponto final da API na função Administrador. Ao usar&#x200B;**&#x200B;**&#x200B;este ponto final, você pode atualizar as seguintes informações dos usuários do Learning Manager:
+Como parte desta atualização, o Learning Manager fornece um ponto final <!-- [PATCH/users/{id}](<https://learningmanager.adobe.com/docs/Learning>Managerapi/v1/#!/user/patch_users_id) --> para atualizar os usuários em um aplicativo. Você pode acessar esse ponto final da API na função Administrador. Ao usar****este ponto final, você pode atualizar as seguintes informações dos usuários do Learning Manager:
 
 * Nome
 * E-mail
@@ -4064,7 +4068,7 @@ A exportação de dados de inscrição costumava falhar se um dos alunos inscrit
 
 **Modelos de e-mail**
 
-* A palavra **parceiros,** que era usada para representar os grupos externos,**&#x200B;** foi **&#x200B;**&#x200B;removida do título e do corpo dos modelos de e-mail. Os grupos externos não são chamados necessariamente de parceiros.\
+* A palavra **parceiros,** que era usada para representar os grupos externos,**** foi **** removida do título e do corpo dos modelos de e-mail. Os grupos externos não são chamados necessariamente de parceiros.\
   **Observação:** este modelo atualizado não será exibido se o modelo padrão já estiver modificado. Para exibir o modelo atualizado, clique em **Reverter para Original** na caixa de diálogo **Visualização do Modelo**.
 
 * O URL não será clicável no e-mail recebido pelos administradores sempre que os modelos de e-mail de **Perfil criado (autoinscrição)** e **Perfil criado (externo/parceiros)** estiverem editados. Esse problema foi corrigido.
