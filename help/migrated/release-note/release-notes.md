@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ba51f210cd63e074c009aa167173cfee35a44fe1
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '40347'
+source-wordcount: '40424'
 ht-degree: 55%
 ---
 # Notas de versão do Adobe Learning Manager
@@ -64,6 +64,10 @@ O Live Hub agora oferece suporte a sessões de até 5.000 participantes, legenda
 **Servidor do Protocolo de Contexto Modelo para o Assistente de Aluno:** os alunos podem acessar o Learning Manager a partir de ferramentas que já usam, como ChatGPT, Claude e agentes personalizados, por meio de um servidor MCP (Protocolo de Contexto Modelo). Os administradores configuram o servidor no aplicativo do administrador de integração. Ele fornece pesquisa, inscrições em listas, obtenção de objeto de aprendizado, obtenção do perfil do usuário, resposta a perguntas de conteúdo de aprendizado e recursos personalizados do Caminho de aprendizado.
 
 [Saiba mais](/help/migrated/integration-admin/feature-summary/configure-alm-mcp-server.md)
+
+**O suporte de LTI para NRPS:** o Adobe Learning Manager agora lê atributos personalizados do aluno por meio do ponto de extremidade opcional Nomes e Serviços de Provisionamento de Função da Interoperabilidade das Ferramentas de Aprendizado. Ele também os lê a partir da solicitação de inicialização. Atributos como país ou cidade são armazenados em campos de perfil agrupáveis. Os parâmetros de inicialização precisam de um prefixo obrigatório para que o Adobe Learning Manager os reconheça. Alguns sistemas de aprendizado, como o Moodle, não oferecem suporte a esse ponto de extremidade. Saiba mais na documentação de integração.
+
+[Saiba mais](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 **Criador de e-mail para cursos e instâncias:** A experiência completa do Criador de e-mail agora está disponível para e-mails no nível do curso e da instância. Os administradores definem layouts e modelos de contas, e os autores personalizam os e-mails do curso e da instância enquanto herdam o layout e a formatação. Um modelo é vinculado ao layout mais próximo disponível, e você pode desvincular um modelo para editá-lo de forma independente. As configurações de **Banner** e **Assinatura** foram movidas da guia **Configurações**, que foi removida, para o **Layout global**. Se o E-mail Builder já estiver ativado para sua conta, você receberá essas alterações automaticamente.
 
@@ -320,7 +324,7 @@ Somente a linha de cabeçalho é afetada; os dados do local subjacente no arquiv
 **O professor não pode ingressar na Sala de Aula Virtual entre módulos**
 Os professores não podem ingressar na sala de aula virtual ao tentar entrar em uma sala fora do horário agendado de seu módulo de curso atribuído.
 
-O Adobe Learning Manager usa uma única sala de aula virtual para todos os módulos de um curso. Quando um professor inicia a sala, a sessão é associada ao módulo vinculado ao URL de ingresso desse professor. Qualquer solicitação de associação subsequente deve corresponder ao módulo ativo associado à sala. Se outro professor tentar participar usando o link de ingresso de um módulo diferente enquanto um módulo diferente estiver ativo, o acesso à sala será negado. Somente um módulo pode estar ativo na sala compartilhada por vez.
+O Adobe Learning Manager usa uma única sala de aula virtual para todos os módulos de um curso. Quando um professor inicia a sala, a sessão é associada ao módulo vinculado ao URL de ingresso desse professor. Qualquer solicitação de associação subsequente deve corresponder ao módulo ativo associado à sala. Se outro professor tentar ingressar usando o link de ingresso de um módulo diferente enquanto um módulo diferente estiver ativo, o acesso à sala será negado. Somente um módulo pode estar ativo na sala compartilhada por vez.
 
 Esse comportamento é esperado na versão atual. As melhorias para permitir que os professores do curso ingressem na sala independentemente do módulo ativo estão planejadas para uma versão futura.
 

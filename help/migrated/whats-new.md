@@ -6,9 +6,9 @@ exl-id: da46f186-3ff3-422a-af49-31c7405fd584
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: b05fc0d33acf0b594a64f3ad4aa9a5c8e570ab30
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '4748'
+source-wordcount: '4825'
 ht-degree: 2%
 ---
 
@@ -88,6 +88,12 @@ Cada pergunta pode ser marcada como obrigatória e configurada para permitir com
 ### Aprovação do instrutor ou conclusão automática
 
 Os autores agora podem escolher se os envios de arquivos exigem a aprovação do professor ou são concluídos automaticamente. Esta configuração é independente do Plano de Avaliação.
+
+## Suporte de LTI para NRPS
+
+O Adobe Learning Manager agora lê atributos personalizados do aluno por meio do ponto de extremidade opcional Nomes e serviços de provisionamento de funções da Interoperabilidade das ferramentas de aprendizado. Ele também os lê a partir da solicitação de inicialização. Atributos como país ou cidade são armazenados em campos de perfil agrupáveis. Os parâmetros de inicialização precisam de um prefixo obrigatório para que o Adobe Learning Manager os reconheça. Alguns sistemas de aprendizado, como o Moodle, não oferecem suporte a esse ponto de extremidade. Saiba mais na documentação de integração.
+
+[Saiba mais](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 ## Servidor do Protocolo de Contexto de Modelo para o Assistente de Aluno
 
