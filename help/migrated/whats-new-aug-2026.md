@@ -3,7 +3,7 @@ description: Saiba mais sobre os novos recursos e aprimoramentos na versão de a
 jcr-language: en_us
 title: Novidades do Adobe Learning Manager na versão de agosto de 2026
 exl-id: da46f186-3ff3-422a-af49-31c7405fd584
-source-git-commit: 123ab618e2e052ef63800463be939de93b5eb99f
+source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
 workflow-type: tm+mt
 source-wordcount: '2644'
 ht-degree: 0%
@@ -228,7 +228,7 @@ Saiba mais sobre as [alterações de API na versão de agosto de 2026 do Adobe L
 |---|---|
 | **MQA: pontuação mais recente vs. mais alta** | Para módulos com várias tentativas, os autores agora podem escolher se a pontuação da tentativa Mais recente ou Mais alta é gravada na transcrição do aluno e usada nos cálculos do catálogo de notas. O padrão existente era o mais recente e assim permanecerá quando a configuração não estiver definida. Para saber mais, saiba mais sobre o [Gradebook para autores](/help/migrated/authors/feature-summary/alm-author-gradebook.md#configurescoresettingsmultipleattempts). |
 | **Visualização de conteúdo na Biblioteca de Conteúdo** | Os autores agora podem visualizar os arquivos de conteúdo carregados diretamente na Biblioteca de conteúdo antes de adicioná-los aos cursos. Saiba mais sobre a [visualização da Biblioteca de Conteúdo](/help/migrated/authors/feature-summary/content-library.md#previewcontentlibrary). |
-| **Relatório de usuário incremental** | Um novo relatório de usuário baseado em API retorna apenas os usuários criados ou modificados desde a última solicitação, reduzindo a transferência de dados para contas grandes usando fluxos de trabalho de sincronização automática de usuários. Saiba mais sobre o [Relatório de Usuário Incremental](/help/migrated/incremental-user-report.md). |
+| **Relatório de usuário incremental** | Um novo relatório de usuário baseado em API retorna apenas os usuários criados ou modificados desde a última solicitação, reduzindo a transferência de dados para contas grandes usando fluxos de trabalho de sincronização automática de usuários. Saiba mais sobre o [Relatório de Usuário Incremental](/help/migrated/api-changes-august-2026.md#incremental-user-report). |
 | **11 novos idiomas no fluidic player** | O Fluidic Player agora oferece suporte a 11 idiomas adicionais, incluindo suporte a script da direita para a esquerda (RTL). Saiba mais sobre o [Fluidic Player](/help/migrated/learners/feature-summary/fluidic-player.md). |
 | **Migração de módulo de LTI** | Os módulos existentes da LTI 1.1 agora podem ser migrados para a LTI 1.3 usando a ferramenta de migração. Saiba mais sobre a [migração de LTI de módulos](/help/migrated/integration-admin/feature-summary/migration-manual.md#migrationofltimodules). |
 | **Construtor de Email: Suporte ao Editor de Rich Text** | Os modelos de e-mail no Adobe Learning Manager agora são compatíveis com formatação de rich text, anexos e automações personalizadas. Saiba mais sobre o [Criador de Email](/help/migrated/administrators/feature-summary/email-builder.md). |
