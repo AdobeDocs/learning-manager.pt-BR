@@ -3,7 +3,7 @@ description: Saiba mais sobre os novos recursos e aprimoramentos na versão de a
 jcr-language: en_us
 title: Novidades do Adobe Learning Manager na versão de agosto de 2026
 exl-id: da46f186-3ff3-422a-af49-31c7405fd584
-source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
+source-git-commit: fea5a3eb1eddc5622c70103374f8b705a6b75534
 workflow-type: tm+mt
 source-wordcount: '2644'
 ht-degree: 0%
