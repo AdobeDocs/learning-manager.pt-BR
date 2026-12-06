@@ -6,7 +6,7 @@ exl-id: da46f186-3ff3-422a-af49-31c7405fd584
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
 source-wordcount: '1802'
 ht-degree: 0%
@@ -99,7 +99,7 @@ Exibir [Criar certificados personalizados](/help/migrated/administrators/feature
 
 A experiência não conectada no Experience Builder permite que as organizações exibam o conteúdo de aprendizado e as páginas do portal para todos os visitantes, incluindo aqueles que não fizeram logon. Esse recurso foi desenvolvido para atrair, informar e envolver alunos potenciais, oferecendo uma visualização suave e com marca de suas ofertas de treinamento antes de exigir que eles façam logon ou se inscrevam.
 
-Exibir [Experiência não conectada no Experience Builder](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-experience.md)
+Exibir [Experiência não conectada no Experience Builder](./administrators/feature-summary/non-logged-in-experience.md)
 
 ## Aprimoramentos de pesquisa avançada
 

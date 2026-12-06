@@ -3,21 +3,23 @@ description: Encontre exemplos de prompts que os alunos podem perguntar no Claud
 jcr-language: en_us
 title: Exemplos de prompts para alunos do Adobe Learning Manager
 exl-id: e5d64ac4-03e9-49bc-95d0-bb074d55987f
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 4dd14225ae90a344f9090e7a415077c3b449240b
 workflow-type: tm+mt
-source-wordcount: '181'
-ht-degree: 2%
+source-wordcount: '260'
+ht-degree: 1%
 ---
 
 # Exemplos de prompts para alunos do Adobe Learning Manager
 
+## Visão geral
+
 Use esses prompts no Claude ou no ChatGPT Enterprise para pesquisar cursos, verificar inscrições e criar caminhos de aprendizado.
 
-Conecte seu cliente de IA primeiro. Saiba mais sobre [conectando seu cliente de IA ao Adobe Learning Manager](/help/migrated/learners/feature-summary/connect-ai-client-to-alm-learner.md). Cada prompt mapeia para uma ferramenta na [referência das ferramentas do aluno](/help/migrated/learners/feature-summary/learner-tools-reference.md).
+Conecte seu cliente de IA primeiro. Exibir [conectar o cliente de IA ao Adobe Learning Manager](/help/migrated/learners/feature-summary/connect-ai-client-to-alm-learner.md). Cada prompt mapeia para uma ferramenta na [Referência das ferramentas do aluno](/help/migrated/learners/feature-summary/learner-tools-reference.md).
 
 >[!TIP]
 >
->Nomeie o que você precisa, como um tópico, um status do curso ou um prazo. Solicitações específicas ajudam o cliente AI a selecionar a ferramenta certa.
+>Nomeie o que você precisa, como um tópico, um status do curso ou um prazo. Solicitações específicas ajudam o cliente AI a selecionar a ferramenta certa. Para perguntas sobre conteúdo de aprendizado, você também pode solicitar um formato de resposta ou nível de detalhe, como um resumo curto ou uma explicação passo a passo. O cliente do AI determina a apresentação final, portanto, o resultado pode ser diferente do Adobe Learning Manager Learning Assistant.
 
 ## Inscrições
 
@@ -39,6 +41,8 @@ Conecte seu cliente de IA primeiro. Saiba mais sobre [conectando seu cliente de 
 |----|----|
 | O que significa o gerenciamento de riscos da cadeia de fornecimento no FedRAMP? | answer_learning_content_question |
 | Explicar os requisitos no meu curso de conformidade. | answer_learning_content_question |
+| Explique os requisitos do meu curso de conformidade em três pontos concisos e inclua as referências de origem. | answer_learning_content_question |
+| Explique passo a passo os requisitos do meu curso de conformidade e inclua as referências de origem. | answer_learning_content_question |
 
 ## Caminhos de aprendizado
 

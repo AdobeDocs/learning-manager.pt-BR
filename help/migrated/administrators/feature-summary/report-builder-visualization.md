@@ -1,9 +1,9 @@
 ---
 title: Visualizações em Report Builder
 description: Crie gráficos e painéis de controle a partir de relatórios salvos no Adobe Learning Manager Report Builder para comparar grupos, identificar tendências e compartilhar resultados.
-source-git-commit: 27a1b9f6669097ce85d1c4994537fb8cdf571abe
+source-git-commit: acea248d4250f987f6e8d69cdea9865b7dc33b9f
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '4187'
 ht-degree: 0%
 ---
 
@@ -57,6 +57,37 @@ Escolha o tipo de gráfico pela pergunta que deseja responder.
 
 Crie um gráfico a partir de um relatório salvo para ver dados de inscrição, conclusão ou tempo gasto rapidamente. Você configura o gráfico uma vez e ele é desenhado a partir dos dados do relatório toda vez que é aberto.
 
+## Tempo e desempenho de carga do gráfico {#chart-load-time}
+
+### Como a visualização funciona {#how-visualization-works}
+
+Um gráfico é criado em um relatório de Report Builder, e um painel pode combinar gráficos de vários relatórios. Um relatório deve ser carregado com êxito para que seu gráfico possa ser plotado. O tempo de carregamento do gráfico, portanto, depende dos dados do relatório, não apenas do gráfico.
+
+### O que afeta o tempo de carregamento do gráfico {#load-time-factors}
+
+Os fatores a seguir se combinam para determinar quanto tempo um gráfico leva para carregar:
+
+* **Filtros aplicados.** Os filtros que reduzem os dados processados têm o maior efeito.
+* **Quantidade de dados no relatório.** Por exemplo, o número de inscrições, usuários, grupos de usuários ou conclusões.
+* **Conjuntos de dados e colunas.** O número de conjuntos de dados e colunas específicas combinados no relatório.
+* **Complexidade do gráfico.** O número de dimensões e medidas, contagens distintas, médias e gráficos dinâmicos.
+
+### Onde os gráficos são carregados de forma confiável {#charts-expected-to-work}
+
+* Gráficos criados em modelos existentes ou em modelos estendidos com campos relacionados logicamente de conjuntos de dados já existentes no modelo.
+* Relatórios em que os filtros, como um intervalo de datas, reduzem bastante os dados processados.
+
+### Onde os gráficos podem não ser carregados {#charts-may-not-work}
+
+* Os gráficos podem expirar ou não carregar quando o relatório processa um volume muito grande de dados. Isso provavelmente acontece em modelos que associam hierarquias de gerentes, grupos de usuários e inscrições.
+* Uma solicitação de gráfico executada por mais tempo do que o limite de tempo é interrompida e o gráfico mostra uma mensagem de erro.
+
+### Melhorar o tempo de carregamento do gráfico {#improve-load-time}
+
+* Restrinja o intervalo de datas, como a data de inscrição, para que o relatório cubra menos dados.
+* Adicione filtros, como grupo de usuários, curso, objeto de aprendizado ou gerente, para reduzir o volume.
+* Reduza a complexidade. Use menos dimensões e medidas por gráfico e evite combinar conjuntos de dados desnecessários.
+
 ### Antes de criar um gráfico {#before-you-create-chart}
 
 Confirme o seguinte:
@@ -64,7 +95,7 @@ Confirme o seguinte:
 * **Salvar o relatório.** A opção para adicionar um gráfico aparece na página de Report Builder após salvar o relatório.
 * **Usar seu próprio relatório.** Duplique um relatório compartilhado para criar sua própria cópia e use-o para criar gráficos.
 * **Verifique o tamanho.** Um relatório com mais de 10 milhões de linhas não pode ser plotado. Um relatório resumido com mais de 10.000 pontos de dados não é plotado. Consulte Limites do gráfico e do painel.
-* **Otimizar os dados para visualização.** Aplique filtros apropriados em nível de relatório ou de gráfico para limitar a quantidade de dados plotados. O tempo necessário para carregar um gráfico depende de fatores como o volume de dados do relatório, o intervalo de datas selecionado e a combinação de conjuntos de dados e tabelas usadas no relatório. Os relatórios que processam grandes volumes de dados ou combinações complexas de conjuntos de dados podem demorar mais para carregar ou podem expirar. Se isso ocorrer, restrinja os filtros ou o intervalo de datas e tente novamente.
+* **Otimizar os dados para visualização.** Aplique filtros no nível do relatório ou do gráfico para limitar os dados plotados. Consulte [Tempo e desempenho de carregamento do gráfico](#chart-load-time).
 * **Conheça suas colunas.** O eixo X (dimensão) e o eixo Y (medida) do gráfico provêm das colunas do relatório. Para resumir o relatório em si, use **Agrupar por** e agrega. Para obter mais informações, consulte Aplicar agrupar por e agregações.
 
 ### Configurar um gráfico {#configure-chart}

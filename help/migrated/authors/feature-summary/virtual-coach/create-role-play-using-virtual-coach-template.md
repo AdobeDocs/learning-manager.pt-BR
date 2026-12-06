@@ -6,9 +6,9 @@ exl-id: f37e93ef-6d76-4b7c-b4c3-f3f8c57b143c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '365'
+source-wordcount: '406'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,9 @@ Os modelos são organizados por domínio, tipo de simulação e idioma. Use os f
 >[!TIP]
 >
 >Selecionar um modelo não bloqueia você em sua configuração padrão. Todos os campos, incluindo o plano de fundo pessoal, tópicos, pesos de pontuação e abertura da conversa, podem ser editados após a seleção do modelo. Trate os modelos como um ponto de partida, não como um design final. Para obter uma explicação completa de cada campo configurável, consulte [criar e publicar uma função de treinador virtual](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md).
-
+>
+>
+>Antes de publicar, observe que a pontuação de aprovação, os pesos do tópico, a taxa de conhecimento/estilo e a opção de upload da apresentação do aluno podem ser editadas somente até que a interpretação de papéis seja publicada. Depois disso, eles são bloqueados. Exiba [Configurações bloqueadas após a publicação](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obter mais informações.
 
 1. Faça logon no Adobe Learning Manager como autor.
 2. Selecione **Virtual Coach** no painel de navegação à esquerda.

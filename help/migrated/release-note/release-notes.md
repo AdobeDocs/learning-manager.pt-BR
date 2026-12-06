@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
-source-wordcount: '40424'
+source-wordcount: '40487'
 ht-degree: 55%
 ---
 # Notas de versão do Adobe Learning Manager
@@ -77,15 +77,15 @@ O Live Hub agora oferece suporte a sessões de até 5.000 participantes, legenda
 
 [Saiba mais](/help/migrated/administrators/feature-summary/safe-exam-browser.md)
 
-**Aprimoramentos não conectados:** o Learning Manager agora habilita o acesso controlado ao conteúdo de aprendizado sem exigir que os usuários entrem.
+**Aprimoramentos na experiência não conectada:** o Adobe Learning Manager apresenta o Catálogo Público, uma página de configuração centralizada que permite que os administradores gerenciem o acesso público ao conteúdo de aprendizado e controlem como as ofertas de aprendizado são descobertas por visitantes não conectados, mecanismos de pesquisa e assistentes de IA.
 
-* **Consumo de conteúdo sem fazer logon:** os administradores ativam ou desativam o acesso não conectado para a conta. Os autores disponibilizam um curso inteiro ou módulos específicos sem fazer logon. Os caminhos de aprendizado e as certificações seguem as configurações dos cursos dentro deles. Somente conteúdo em ritmo individualizado é compatível.
-* **Catálogos públicos:** os administradores escolhem quais catálogos aparecem na academia pública.
-* **Descoberta por mecanismos de pesquisa e assistentes de IA (Beta):** academias públicas podem ser descobertas por mecanismos de pesquisa e assistentes de IA. Cada academia recebe seu próprio mapa do site e o robots.txt, e o Learning Manager gera metatítulos, metadescrições e dados estruturados automaticamente. Esse recurso requer um domínio personalizado no Adobe Learning Manager nativo.
+O conector Acesso a dados de treinamento (TDA), anteriormente disponível para Administradores de integração, foi descontinuado e sua funcionalidade agora está disponível em configurações do catálogo público.  Os administradores podem gerenciar os domínios com lista de permissões e a recuperação de dados, bem como os endpoints do serviço de pesquisa a partir da entrega de dados nas configurações do Catálogo Público.
 
->[!NOTE]
->
->A documentação desse recurso será disponibilizada em breve.
+**Como funcionam os catálogos públicos**
+
+* Os administradores podem ativar o Catálogo público em Configurações avançadas, selecionar os catálogos a serem exibidos na academia pública e controlar como os mecanismos de pesquisa e os assistentes de IA descobrem páginas de aprendizado público. O Adobe Learning Manager também oferece suporte à descoberta por meio de mapas de site, arquivos robots.txt e dados estruturados gerados automaticamente. Exiba [Experiência não conectada](../administrators/feature-summary/non-logged-in-experience.md) para obter mais informações.
+* Os autores podem criar e gerenciar conteúdo de aprendizado que pode ser disponibilizado por meio de catálogos públicos. Exiba [Criar um curso não conectado](/help/migrated/authors/feature-summary/non-logged-in-course.md) para obter mais informações.
+* Os alunos podem explorar conteúdo de aprendizado disponível publicamente sem fazer logon e descobrir oportunidades de aprendizado relevantes por meio de mecanismos de pesquisa e assistentes de IA. Veja [Explorar cursos sem fazer logon](../learners/feature-summary/non-logged-in-course-learners.md) para saber mais.
 
 **Virtual Coach:** o Virtual Coach é uma solução de treinamento e interpretação baseada em IA que permite que os alunos pratiquem conversas realistas no local de trabalho. Ele suporta nove idiomas e pode ser usado como uma ajuda de tarefa independente ou incorporado em um curso.
 

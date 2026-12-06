@@ -6,13 +6,15 @@ exl-id: c33ec5e4-0e96-4452-ada7-d48f9c71a123
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '926'
+source-wordcount: '969'
 ht-degree: 0%
 ---
 
 # Adicionar uma interpretação de função de treinador virtual a um curso
+
+## Visão geral
 
 O Publish é uma encenação de treinador virtual como uma ajuda de tarefa e, em seguida, adiciona-a a um curso para que os alunos possam acessá-la como parte de uma jornada de aprendizado estruturada.
 
@@ -65,6 +67,8 @@ Depois que a ajuda de tarefa for publicada, adicione-a a qualquer curso como um 
 >[!NOTE]
 >
 >Todas as atualizações feitas na ajuda de tarefa, incluindo alterações no conteúdo de representação, são refletidas automaticamente em todos os cursos aos quais foram adicionadas. Se a interpretação fizer parte de uma avaliação formal, republique a ajuda de tarefa depois de fazer alterações para que os alunos vejam a versão mais recente.
+>
+>Isso não se aplica à pontuação de aprovação, pesos de tópico, taxa de conhecimento/estilo ou opção de upload de apresentação do aluno. Eles são bloqueados depois que a interpretação de função é publicada, portanto, a atualização da ajuda de tarefa não pode alterá-los. Exiba [Configurações bloqueadas após a publicação](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obter mais informações.
 
 ## Empacotar virtual coach como parte de uma jornada de aprendizado
 

@@ -6,9 +6,9 @@ exl-id: b8955b04-4655-413a-b570-a05b1f76285c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1904'
+source-wordcount: '1960'
 ht-degree: 0%
 ---
 
@@ -29,9 +29,10 @@ Isso depende do tipo de pessoa selecionado. **Pessoas do Sistema** oferecem supo
 
 4. **Como escrevo um bom aviso para o Assistente de Cocriação de IA?**
 Insira uma breve descrição que contorne o cenário, como `Handling price objections in enterprise sales` ou `Pitching our new product to a buying committee`. O assistente de IA faz perguntas de acompanhamento para ajudar você a criar os tópicos Visão geral, personalidade da IA e Avaliação. Forneça o máximo de contexto possível sobre a situação, o papel e as preocupações da pessoa, e como você quer medir o sucesso. Mais detalhes em sua descrição inicial significam menos idas e vindas no bate-papo. Consulte [reunir materiais para uma interpretação de função de treinador virtual](/help/migrated/authors/feature-summary/virtual-coach/gather-materials-for-virtual-coach-role-play.md) para obter um modelo de prompt mais completo.
-
 5. **Posso editar uma reprodução de função após sua publicação?**
 Sim As alterações nas configurações personalizadas, nos tópicos e em outras configurações entram em vigor imediatamente para qualquer interpretação de função não publicada. Se uma ação já estiver publicada e atribuída aos alunos, republice-a depois de fazer alterações para que os alunos vejam a versão mais recente.
+
+   **Exceção:** quatro configurações são bloqueadas após a publicação e não podem ser editadas: a pontuação de aprovação, as espessuras do tópico, a taxa de Conhecimento/Estilo e a opção Permitir que os alunos carreguem sua própria apresentação. Bloqueá-los mantém a pontuação, os dados de conclusão e os relatórios consistentes, para que cada aluno seja medido com base no mesmo padrão. Exiba [Configurações bloqueadas após a publicação](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obter mais informações.
 
 Para perguntas gerais sobre produtos, licenciamento e administração, consulte as [Perguntas frequentes sobre o Adobe Learning Manager Virtual Coach](/help/migrated/authors/feature-summary/virtual-coach/virtual-coach-faq.md).
 
