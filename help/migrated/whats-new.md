@@ -6,17 +6,11 @@ exl-id: da46f186-3ff3-422a-af49-31c7405fd584
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
+source-git-commit: ae406a00ff3ec19086b6d293c7bea86087ead918
 workflow-type: tm+mt
-source-wordcount: '4825'
+source-wordcount: '4718'
 ht-degree: 2%
 ---
-
->[!IMPORTANT]
->
->**Aviso de Isenção de Responsabilidade**
->
->Os recursos beta podem conter defeitos e são fornecidos “NO ESTADO EM QUE SE ENCONTRAM” sem garantias de nenhum tipo. o Adobe tem o único critério de disponibilizar os recursos beta para o público em geral. O Adobe não tem obrigação de manter, corrigir, atualizar, alterar, modificar ou dar suporte (por meio dos Serviços de Suporte do Adobe ou de outra forma) aos recursos beta. Caso um recurso beta se torne disponível ao público, ele pode estar sujeito a termos e condições adicionais, incluindo taxas aplicáveis. Os recursos beta estão sujeitos a alterações sem aviso prévio, incluindo a descontinuação. Recomenda-se que os clientes tenham cuidado e não dependam de forma alguma do funcionamento ou desempenho ininterrupto ou sem erros dos recursos beta. Portanto, qualquer uso dos recursos beta é inteiramente por conta e risco do Cliente. Os recursos do produto e a documentação relacionada podem mudar conforme o recurso evolui. Esta documentação reflete a experiência beta atual e não deve ser considerada uma documentação final ou completa do produto.
 
 # Novidades na versão de dezembro de 2026 do Adobe Learning Manager
 
@@ -293,42 +287,27 @@ Quando os autores adicionam um curso ou caminho de aprendizado, uma janela lista
 
 ## Aprimoramentos não conectados
 
-O Learning Manager agora permite o acesso controlado ao conteúdo de aprendizado sem exigir que os usuários façam logon. Os administradores podem especificar quais catálogos são públicos, enquanto os autores podem determinar quais cursos e módulos estão disponíveis sem uma conta. O conteúdo público é publicado como páginas rastreáveis e legíveis por IA, tornando a academia detectável por meio de mecanismos de pesquisa e assistentes de IA, como Claude e ChatGPT. O uso anônimo é rastreado por visitante e relatado separadamente do uso conectado.
-
-### Consumo de conteúdo sem fazer logon
-
-Os visitantes da sua academia pública agora podem reproduzir o conteúdo selecionado diretamente da página de visão geral do curso, sem precisar ter uma conta, um email ou um formulário.
-
-* **Ativar ou desativar o acesso não conectado:** os administradores podem ativar ou desativar o consumo de conteúdo não conectado para toda a conta.
-* **Disponibilizar cursos ou módulos sem fazer logon:** os autores podem disponibilizar um curso inteiro sem fazer logon ou abrir apenas módulos específicos, como um módulo introdutório gratuito antes do conteúdo avançado controlado.
-* **Herdar configurações dos cursos:** os caminhos de aprendizado e as certificações seguem as configurações dos cursos dentro deles, sem nenhuma configuração extra.
-* **Exibir conteúdo sem fazer logon:** alunos não autenticados podem exibir conteúdo não conectado disponível sem fazer logon na conta.
-* **Somente conteúdo de ritmo individualizado:** conteúdo de terceiros licenciado e conteúdo de catálogo adquirido não podem ser disponibilizados sem logon.
-* **Relatórios sobre consumo anônimo:** Um relatório sobre consumo mensal não conectado pode ser gerado.
-* **Habilitar o aprendizado não conectado entre plataformas:** o consumo de conteúdo não conectado é compatível com Adobe Learning Manager nativo na Web e em dispositivos móveis, em implantações sem periféricos e em academias baseadas em widget do Adobe Experience Manager Sites.
+O Adobe Learning Manager agora permite o acesso controlado ao conteúdo de aprendizado sem exigir que os usuários façam logon. Os administradores podem especificar quais catálogos são públicos. As visões gerais de treinamento no catálogo público são publicadas como páginas rastreáveis, legíveis por IA, tornando a academia detectável por meio de mecanismos de pesquisa e assistentes de IA, como Claude e ChatGPT.
 
 ### Escolher quais catálogos são públicos
 
-Os administradores agora podem escolher os catálogos específicos que aparecem na academia pública. Somente esses catálogos podem ser pesquisados por visitantes anônimos e indexados por mecanismos de pesquisa e assistentes de IA, portanto, os cursos de teste ou conteúdo interno permanecem privados.
- 
+Os administradores agora podem selecionar catálogos específicos que aparecem na academia pública. Somente esses catálogos podem ser pesquisados por visitantes anônimos e indexados por mecanismos de pesquisa e assistentes de IA, portanto, os cursos de teste ou conteúdo interno permanecem privados.
 
-### Encontre em mecanismos de pesquisa e assistentes de IA (beta)
+### Descobrir em mecanismos de pesquisa e assistentes de IA
 
 O Adobe Learning Manager agora pode tornar sua academia pública detectável por mecanismos de pesquisa como Google e por assistentes de IA como ChatGPT, Claude e Gemini. Seus cursos podem então aparecer em resultados de pesquisa e respostas geradas por IA, atribuídas à sua academia.
 
-* Os controles em nível de conta permitem que os administradores decidam se os rastreadores podem acessar a academia pública e se seu conteúdo pode ser indexado.
+* Os controles no nível da conta permitem que os administradores decidam se os rastreadores podem acessar a academia pública e se o conteúdo da página pode ser indexado.
 * Cada academia recebe seu próprio mapa do site e o robots.txt, gerado automaticamente a partir dos catálogos que você tornou públicos.
 * As páginas são renderizadas previamente para rastreadores, de modo que os assistentes de IA que não executam o JavaScript ainda podem lê-las.
-* Os rastreadores só veem o que um visitante poderia acessar. O conteúdo controlado nunca é exposto.
-* Metatítulo, descrição e dados estruturados: o Adobe Learning Manager os gera automaticamente para cada curso, caminho de aprendizado e certificação, com base nos metadados de aprendizado.
+* Os rastreadores só veem o que um visitante pode acessar.
+* Metatítulo, descrição e dados estruturados: o Adobe Learning Manager pode gerá-los automaticamente para cada curso, caminho de aprendizado e certificação, com base nos metadados de aprendizado.
 
 >[!NOTE]
 >
 >A descoberta de IA e pesquisa no Adobe Learning Manager nativo requer um domínio personalizado. As implantações sem periféricos precisarão implementar partes da configuração em seu próprio ambiente.
 
->[!NOTE]
->
->A documentação desse recurso será disponibilizada em breve.
+[Saiba mais](/help/migrated/administrators/feature-summary/non-logged-in-experience.md).
 
 ## Remover um curso sem tornar um caminho de aprendizado inacessível
 
@@ -349,6 +328,31 @@ Quando os usuários selecionam **Inscrever-se** em uma página acessada por meio
 O Report Builder agora inclui o nome do conjunto de dados nos cabeçalhos de coluna padrão de relatórios baixados. Portanto, o Nome do conjunto de dados do Objeto de Aprendizado aparece como **Objeto de Aprendizado - Nome** em vez de **Nome**. Para colunas agregadas, o cabeçalho também inclui a função, como “**Contagem de Objeto de Aprendizado - ID**”. Se você inserir um nome personalizado no campo **Alias** de uma coluna, esse alias será usado como o cabeçalho e permanecerá inalterado.
 
 Após a atualização, os relatórios existentes sem aliases personalizados mostram os cabeçalhos atualizados, enquanto os dados, filtros e agendamentos dos relatórios não são afetados. Se os seus scripts, planilhas, painéis de inteligência comercial ou integrações fizerem referência a colunas por cabeçalho, atualize-os para os novos nomes ou defina um alias personalizado para manter um cabeçalho específico.
+
+## Adobe Learning Manager Content Composer (Beta)
+
+Os autores agora podem incorporar conteúdo da Web e PDF diretamente em seus cursos. Esta atualização beta também melhora a criação assistida por IA, a navegação no curso e a experiência de quiz no dispositivo móvel.
+
+### Incorporar conteúdo da Web e PDF
+
+Use o bloco [Objeto da Web](./authors/feature-summary/content-composer/add-content-component.md#add-a-web-object) para adicionar uma página da Web por URL, colar código incorporado ou carregar um PDF de até 100 MB. Os autores podem visualizar um PDF durante o upload. O bloco mantém o PDF carregado quando os autores alternam para outro tipo de origem.
+
+### Melhorias na criação
+
+- Os contornos do curso sugerem mesclar tópicos com material de origem limitado. O Compositor de conteúdo também verifica o conteúdo gerado por IA antes de adicioná-lo a um curso.
+- As preferências no menu da conta permitem que os autores alterem o tema e o idioma do aplicativo. Agora, a opção Recentes mostra apenas os projetos que pertencem ao autor.
+- O navegador avisa os autores antes que eles recarregem ou fechem a página enquanto o Compositor de conteúdo está gerando conteúdo, respondendo a um prompt ou fazendo upload de um arquivo.
+
+### Navegação e questionários do aluno
+
+- Os alunos podem recolher o sumário nos cursos publicados no Adobe Learning Manager ou exportados como pacotes SCORM. Em dispositivos móveis, o sumário é aberto no conteúdo do curso.
+- As edições da opção Quiz feitas pelo assistente do AI agora são exibidas no editor. As respostas corretas são destacadas após o envio, e os resultados do quiz se ajustam a telas menores.
+
+### Melhorias anteriores da versão beta para publicação e vídeo
+
+Uma atualização beta anterior melhorou a confiabilidade ao baixar grandes pacotes SCORM ou publicar grandes cursos na Adobe Learning Manager. Os vídeos carregados agora podem ser reproduzidos e buscados antes que o arquivo seja carregado completamente, e os autores podem visualizar um vídeo assim que selecionarem para upload.
+
+[Saiba mais](./authors/feature-summary/content-composer/content-composer-help.md)
 
 ## Hub ao vivo
 
