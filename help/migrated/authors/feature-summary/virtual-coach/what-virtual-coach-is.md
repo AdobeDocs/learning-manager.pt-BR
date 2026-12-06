@@ -6,9 +6,9 @@ exl-id: f876ff9a-69d0-4317-883e-5d4a947aba29
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1637'
+source-wordcount: '1662'
 ht-degree: 0%
 ---
 
@@ -97,6 +97,8 @@ Um autor cria cada interpretação a partir de materiais fornecidos por ele — 
 ## Como funciona a pontuação
 
 Cada interpretação produz uma pontuação geral composta de uma **pontuação de conhecimento** (se o aluno abordou os tópicos necessários e forneceu informações precisas) e uma **pontuação de estilo** (como o aluno se comunicou — ritmo, clareza, palavras de preenchimento, comprimento da frase e energia). Os autores definem o peso de cada componente quando configuram o cenário. Entenda a divisão completa de como essas pontuações são calculadas e como interpretar um relatório. Saiba mais sobre [noções básicas sobre o relatório de desempenho do Virtual Coach](/help/migrated/learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md).
+
+Pontuação de aprovação, pesos de tópico e a proporção Conhecimento/Estilo são bloqueados depois que a interpretação de papéis é publicada. Exiba [Configurações bloqueadas após a publicação](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obter mais informações.
 
 ## Principais recursos
 

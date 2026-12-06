@@ -6,7 +6,7 @@ exl-id: b5cbe224-e3ee-4ac2-8d9b-95249044dfa6
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: be7170bc8e384e0084eaa62b6f31ac0332bac6b5
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
 source-wordcount: '7194'
 ht-degree: 4%
@@ -404,27 +404,26 @@ Quando os cursos são cobráveis, os autores podem especificar o curso, o caminh
 
 ### Formação automática de equipes para envios baseados em equipe {#enable-auto-team-formation}
 
-Ative a formação automática da equipe nas configurações do administrador para que o Adobe Learning Manager agrupe os alunos inscritos nas equipes antes que cada instância do curso comece.
+Ative a formação automática de equipes nas configurações do administrador para que o Adobe Learning Manager agrupe os alunos inscritos em equipes antes que cada instância do curso comece.
 
-Essa configuração é opcional. Os envios para equipes funcionam sem ti e os professores podem criar equipes manualmente.
+Essa configuração é opcional. Os envios para equipes funcionam sem ele e os professores podem criar equipes manualmente.
 
-Ao ativar essa configuração de conta, o Adobe Learning Manager agrupa automaticamente os alunos inscritos em equipes um número definido de dias antes do início de cada instância do curso. A configuração fica desativada por padrão. Os autores podem ajustar a programação de seus cursos, e os professores ainda podem criar equipes manualmente.
+Ao ativar essa configuração de conta, o Adobe Learning Manager agrupa automaticamente os alunos inscritos em equipes um número definido de dias antes do início de cada instância do curso. A configuração fica desativada por padrão. Os autores podem ajustar o agendamento dos cursos, e os professores ainda podem criar equipes manualmente.
 
 1. No aplicativo do administrador, selecione **Configurações** > **Geral**.
-
-1. Na seção **Formação automática da equipe para envios com base na equipe**, selecione **Editar**. A opção permanece desativada por padrão.
+2. Na **Formação automática de equipe para a seção de envios com base em equipe**, selecione **Editar**. A opção permanece desativada por padrão.
 
    ![Seção de formação automática de equipe nas Configurações gerais](assets/Group-Team-submission-and-rubric-based-assessments-image1.png "seção de formação automática de equipe")
 
-1. Marque a caixa de seleção **Habilitar**.
+3. Marque a caixa de seleção **Habilitar**.
 
    ![Habilitar caixa de seleção para formação automática de equipe](assets/Group-Team-submission-and-rubric-based-assessments-image2.png "Habilitar caixa de seleção")
 
-1. Em **Cronograma de formação de equipes**, insira o número de dias no campo **Criar equipes**. O valor deve ser 0 ou superior. Esse campo é obrigatório.
+4. Em **Cronograma de formação de equipes**, insira o número de dias no campo **Criar equipes**. O valor deve ser 0 ou superior. Esse campo é obrigatório.
 
    ![Criar campo de equipes no cronograma de formação de equipes](assets/Group-Team-submission-and-rubric-based-assessments-image3.png "Cronograma de formação de equipes")
 
-1. Selecione **Salvar**.
+5. Selecione **Salvar**.
 
 A configuração funciona apenas para cursos que têm um módulo de envio de arquivos com base em equipe e uma data de início da instância.
 

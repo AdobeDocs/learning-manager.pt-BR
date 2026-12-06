@@ -6,9 +6,9 @@ contentowner: mmanuel
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 881f7084eee643e8f3e91f89961332e310a6252b
 workflow-type: tm+mt
-source-wordcount: '1426'
+source-wordcount: '1457'
 ht-degree: 6%
 ---
 
@@ -244,11 +244,15 @@ O conector Acesso a dados de treinamento permite que as organizações criem int
 - Criação de experiência de aprendizado sem periféricos.
 - Recursos avançados de pesquisa e filtragem.
 
-Para mais informações, consulte [Conector de Acesso a Dados de Treinamento](/help/migrated/integration-admin/feature-summary/training-data-access-connector.md).
+>[!NOTE]
+> 
+> A partir da versão M47 de dezembro de 2026, o conector TDA (Training Data Access) foi descontinuado. Os administradores devem ativar o acesso não conectado aos metadados de treinamento por meio das configurações Ativar catálogo público.
+
+Para obter mais informações, consulte [Ativar Catálogo Público](../../administrators/feature-summary/non-logged-in-experience.md).
 
 ## Conectores de comércio eletrônico e marketing
 
-Esses conectores permitem a monetização do conteúdo de aprendizado e a integração com plataformas de automação de marketing.
+Esses conectores permitem a monetização do conteúdo de aprendizagem e a integração com plataformas de automação de marketing.
 
 ### Conector do Adobe Commerce
 

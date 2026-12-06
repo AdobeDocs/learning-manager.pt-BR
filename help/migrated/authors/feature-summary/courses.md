@@ -7,9 +7,9 @@ exl-id: c5257796-0afa-4021-bd17-d3f1e9a86948
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: f752ede2a7b2980bad014fcbcaa2d7028d695321
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
-source-wordcount: '12311'
+source-wordcount: '12319'
 ht-degree: 47%
 ---
 # Criar, modificar e publicar cursos
@@ -151,7 +151,7 @@ Depois de ativar o Gradebook, adicione seus módulos de conteúdo e atribua uma 
 >
 >A escala de pontuação não precisa ser compatível com todos os tipos de distribuição. Uma sessão de sala de aula com pontuação de 100 e um módulo SCORM com pontuação de 10 podem coexistir no mesmo Gradebook. A fórmula normaliza cada contribuição automaticamente.
 
-### Adicionar um módulo de envio com base em equipe no Adobe Learning Manager
+### Adicionar um módulo de envio com base em equipe no Adobe Learning Manager {#add-team-based-submission-module}
 
 Adicione um módulo de envio de arquivo com base em equipe para que um membro da equipe possa enviar um arquivo para toda a equipe e escolha como ele será revisado e pontuado.
 
@@ -160,33 +160,27 @@ Um módulo de envio de arquivos baseado em equipe permite que um aluno envie um 
 ### Adicionar o módulo a um curso
 
 1. Faça logon no Adobe Learning Manager como autor.
-
-1. No aplicativo do autor, crie um curso ou abra um curso não publicado.
-
-1. Adicione um novo módulo de atividade.
-
-1. Selecione o tipo de atividade de envio de arquivos.
-
-1. Selecione a opção com base em equipes. A opção individual é o módulo anterior de envio de arquivos para alunos únicos.
+2. No aplicativo do autor, crie um curso ou abra um curso não publicado.
+3. Adicione um novo módulo de atividade.
+4. Selecione o tipo de atividade de envio de arquivos.
+5. Selecione a opção com base em equipes. A opção individual é o módulo anterior de envio de arquivos para alunos únicos.
 
    ![](assets/Group-Team-submission-and-rubric-based-assessments-image4.png)
 
-1. Selecione o professor ou professores.
-
-1. Defina a duração do módulo.
+6. Selecione o professor ou professores.
+7. Defina a duração do módulo.
 
 Um curso pode ter módulos de envio individuais e com base em equipe juntos. Todos os módulos com base em equipe em uma instância do curso compartilham as mesmas equipes.
 
 ### Escolher as opções de revisão e pontuação
 
 1. Abra o módulo de envio de arquivos baseado em equipe.
-
-1. Escolha se a **aprovação do revisor é necessária**.
+2. Escolha se a **aprovação do revisor é necessária**.
 
    * Se você ativá-lo, um professor deverá aprovar ou rejeitar cada envio antes que o módulo seja concluído.
    * Se você desativá-lo, o módulo será concluído para todos os membros da equipe assim que a equipe enviar.
 
-1. Escolha um método de pontuação:
+3. Escolha um método de pontuação:
 
    * Selecione a pontuação manual para permitir que o professor insira uma pontuação geral.
    * Selecione a pontuação baseada em critérios para calcular a pontuação a partir dos pontos em cada opção do plano de avaliação. Este método requer um Plano de Avaliação.
@@ -206,10 +200,8 @@ Um plano de avaliação é o conjunto de perguntas que os professores usam para 
 #### Ativar o plano de avaliação
 
 1. Ativar o Plano de Avaliação.
-
-1. Insira uma descrição da avaliação.
-
-1. Escolha se os alunos podem exibir o plano de avaliação antes de enviar. Essa opção está desativada por padrão. Os alunos veem a descrição da avaliação e a descrição de cada critério. Eles não veem as opções de resposta, pontos ou peso.
+2. Insira uma descrição da avaliação.
+3. Escolha se os alunos podem exibir o plano de avaliação antes de enviar. Essa opção está desativada por padrão. Os alunos veem a descrição da avaliação e a descrição de cada critério. Eles não veem as opções de resposta, pontos ou peso.
 
    ![Configurações do plano de avaliação para um módulo de envio de arquivos](assets/Group-Team-submission-and-rubric-based-assessments-image6.png "Configurações do plano de avaliação")
 
@@ -221,7 +213,7 @@ Você pode adicionar até 100 parâmetros de avaliação. Cada parâmetro é obj
 
    ![Definir opção de parâmetros com o campo Parâmetro/Pergunta](assets/Group-Team-submission-and-rubric-based-assessments-image7.png "Definir parâmetros")
 
-1. Selecione o tipo de parâmetro:
+2. Selecione o tipo de parâmetro:
 
    * **Objetivo:** o professor seleciona opções de resposta. Adicione as opções.
 
@@ -231,18 +223,15 @@ Você pode adicionar até 100 parâmetros de avaliação. Cada parâmetro é obj
 
      ![Parâmetro subjetivo com uma resposta descritiva](assets/Group-Team-submission-and-rubric-based-assessments-image9.png "Parâmetro subjetivo")
 
-1. Para um parâmetro de objetivo com pontuação baseada em critérios, insira pontos em número inteiro para cada opção. Números negativos são permitidos. Cada opção precisa de um valor de ponto.
-
-1. Escolha as configurações de parâmetro:
+3. Para um parâmetro de objetivo com pontuação baseada em critérios, insira pontos em número inteiro para cada opção. Números negativos são permitidos. Cada opção precisa de um valor de ponto.
+4. Escolha as configurações de parâmetro:
 
    * **Obrigatório:** o professor deve responder ao parâmetro. Os parâmetros que não são obrigatórios mostram uma tag opcional ao professor.
    * **Permitir comentários do revisor:** o professor pode adicionar comentários ao parâmetro. Esta opção é exibida somente para parâmetros de objetivo.
 
-1. Para permitir que os professores adicionem um comentário para todo o plano de avaliação, ative as observações gerais.
-
-1. Repita o procedimento para cada pergunta.
-
-1. Selecione **Salvar**.
+5. Para permitir que os professores adicionem um comentário para todo o plano de avaliação, ative as observações gerais.
+6. Repita o procedimento para cada pergunta.
+7. Selecione **Salvar**.
 
 >[!NOTE]
 >
@@ -320,29 +309,25 @@ A criação automática de equipes atua como fallback quando os professores não
 
 O curso deve incluir um módulo de envio com base em equipe. Cada instância precisa de uma data de início.
 
-## Definir as regras da equipe para um curso
+### Definir as regras da equipe para um curso
 
 1. No aplicativo do autor, abra um curso que tenha um módulo de envio com base em equipe.
-
-1. Abra as configurações do curso e encontre a configuração **Formação automática de equipe para envios de equipe**. Aparece somente quando o curso tem pelo menos um módulo de envio de arquivos baseado em equipe.
-
-1. Selecione **Habilitar**.
+2. Abra as configurações do curso e encontre a configuração **Formação automática de equipe para envios de equipe**. Aparece somente quando o curso tem pelo menos um módulo de envio de arquivos baseado em equipe.
+3. Selecione **Habilitar**.
 
    ![Habilitar opção para formação automática de equipe nas configurações do curso](assets/Group-Team-submission-and-rubric-based-assessments-image10.png "Habilitar formação automática de equipe")
 
-1. Revise o **cronograma de formação de equipes**. Se o administrador ativou a configuração da conta, ele mostra o número de dias que definiu. Equipes são criadas muitos dias antes da data de início da instância.
-
-1. Opcional: para alterar o número de dias deste curso, selecione **Editar**, selecione **Sim** no aviso e insira um novo número.
+4. Revise o **cronograma de formação de equipes**. Se o administrador ativou a configuração da conta, ele mostra o número de dias que definiu. Equipes são criadas muitos dias antes da data de início da instância.
+5. Opcional: para alterar o número de dias deste curso, selecione **Editar**, selecione **Sim** no aviso e insira um novo número.
 
    ![Aviso mostrado ao editar o agendamento de formação de equipe](assets/Group-Team-submission-and-rubric-based-assessments-image11.png "Editar aviso")
 
-1. Altere o valor para um diferente.
+6. Altere o valor para um diferente.
 
    ![Campo de valor do agendamento de formação da equipe](assets/Group-Team-submission-and-rubric-based-assessments-image12.png "Valor do agendamento de formação da equipe")
 
-1. Revise o **cronograma de formação de equipes**. Começa com o valor da conta. Para usar um lead time diferente, informe um novo número de dias.
-
-1. Escolha como formar equipes. Insira 1 ou superior. Uma equipe pode ter até 100 membros.
+7. Revise o **cronograma de formação de equipes**. Começa com o valor da conta. Para usar um lead time diferente, informe um novo número de dias.
+8. Escolha como formar equipes. Insira 1 ou superior. Uma equipe pode ter até 100 membros.
 
    * Selecione **Membros por equipe** e insira o número de alunos de cada equipe.
 
@@ -352,7 +337,7 @@ O curso deve incluir um módulo de envio com base em equipe. Cada instância pre
 
      ![Opção de número de equipes](assets/Group-Team-submission-and-rubric-based-assessments-image14.png "Número de equipes")
 
-1. Salve suas alterações e publique o curso.
+9. Salve suas alterações e publique o curso.
 
 >[!WARNING]
 >
@@ -360,29 +345,30 @@ O curso deve incluir um módulo de envio com base em equipe. Cada instância pre
 
 ![Curso publicado com configurações automáticas de formação da equipe](assets/Group-Team-submission-and-rubric-based-assessments-image15.png "Configurações do curso publicado")
 
-## Definir a data de início da instância
+### Definir a data de início da instância
 
 1. Abra a instância do curso.
-
-1. Insira uma data de início e selecione **Salvar**.
+2. Insira uma data de início e selecione **Salvar**.
 
    ![Campo de data de início da instância](assets/Group-Team-submission-and-rubric-based-assessments-image16.png "Data de início da instância")
 
 As equipes são criadas às 12:00h no dia do prazo de entrega, no fuso horário da instância. Por exemplo, com um prazo de entrega de 3 dias, as equipes são criadas às 12:00h três dias antes da data de início. A data de início define apenas essa duração. Isso não bloqueia a inscrição.
 
-## Alterar as regras de equipe após a publicação
+### Alterar as regras de equipe após a publicação
 
 Você pode alterar a regra, **Membros por equipe**, ou **Número de equipes** a qualquer momento. A alteração se aplica a todas as instâncias, mas entra em vigor somente onde as equipes ainda não foram criadas. Equipes que já existem nunca são reagrupadas.
 
-## Usar cursos em equipe nos caminhos de aprendizado
+### Usar cursos em equipe nos caminhos de aprendizado
 
 As equipes pertencem à instância do curso. Se você adicionar um curso baseado em equipe a um caminho de aprendizado, defina o prazo de entrega e a data de início na instância do curso, não no caminho de aprendizado. Para saber como os alunos são divididos, consulte Configurações e limites do grupo.
 
-## Solução de problemas
+### Solução de problemas
 
-**As equipes não foram criadas para uma instância.** Verifique se a instância tem uma data de início. A criação automática não ocorre sem uma. Verifique também se a formação automática do grupo está ativada para o curso. As equipes não foram criadas para uma instância que começa em breve.
+**Equipes não foram criadas para uma instância.**
+Verifique se a instância tem uma data de início. A criação automática não ocorre sem uma. Verifique também se a formação automática do grupo está ativada para o curso. As equipes não foram criadas para uma instância que começa em breve.
 
-**Não é possível encontrar a configuração de nível de curso.** A configuração aparece somente quando o curso tem pelo menos um módulo baseado em equipe. Adicione uma antes de publicar.
+**Você não pode encontrar a configuração de nível de curso.**
+A configuração aparece somente quando o curso tem pelo menos um módulo baseado em equipe. Adicione uma antes de publicar.
 
 **Você alterou as regras, mas as equipes não foram alteradas.** As regras se aplicam apenas se as equipes não tiverem sido criadas para a instância. Para alterar as equipes existentes, peça ao professor para editá-las.
 
@@ -1497,7 +1483,7 @@ Você também pode publicar módulos de curso no Learning Manager a partir do so
 1. Faça logon com as credenciais da Adobe. Se não tiver uma Adobe ID, clique em **[!UICONTROL Criar conta]**. Após a autorização, você será direcionado para a página de publicação do módulo.
 1. Forneça quaisquer informações básicas sobre o módulo e clique em Publicar.
 
-Você pode ver o módulo publicado na página de módulos do Learning Manager. Para obter mais informações, consulte [Publicar projeto no Adobe Learning Manager.](https://helpx.adobe.com/br/captivate/classic/publish-project-to-captivate-prime.html)
+Você pode ver o módulo publicado na página de módulos do Learning Manager. Para obter mais informações, consulte [Publicar projeto no Adobe Learning Manager.](https://helpx.adobe.com/captivate/classic/publish-project-to-captivate-prime.html)
 
 ## Eficácia do curso {#courseeffectiveness}
 

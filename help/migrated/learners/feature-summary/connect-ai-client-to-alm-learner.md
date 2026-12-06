@@ -3,9 +3,9 @@ description: Autorize seu cliente de IA a acessar o Adobe Learning Manager uma v
 jcr-language: en_us
 title: Conectar seu cliente de IA ao Adobe Learning Manager
 exl-id: dfb3d08d-405d-468c-9126-71a345815d5c
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 4dd14225ae90a344f9090e7a415077c3b449240b
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '271'
 ht-degree: 0%
 ---
 
@@ -19,11 +19,11 @@ O administrador de integração deve configurar primeiro o conector. Se não enc
 2. Localize o conector do Adobe Learning Manager na lista de conectores.
 3. Selecione **Conectar**.
 4. Autentique a conexão e forneça os detalhes da sua conta da Adobe Learning Manager quando solicitado.
-5. Faça uma pergunta sobre seu aprendizado. Para obter ideias, saiba mais sobre [exemplos de prompts para alunos](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md).
+5. Faça uma pergunta sobre seu aprendizado. Para ideias, veja [Prompts de exemplo para alunos](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md).
 
 >[!NOTE]
 >
->Você autentica uma vez. Suas solicitações são executadas com suas próprias permissões, de modo que você veja apenas o que pode acessar no Adobe Learning Manager.
+>Você autentica uma vez. Suas solicitações são executadas com suas próprias permissões, de modo que você veja apenas o que pode acessar no Adobe Learning Manager. As respostas a perguntas sobre conteúdo de aprendizado podem diferir em termos de texto, formatação e nível de detalhe das respostas no Adobe Learning Manager Learning Assistant. Seu cliente de IA compõe a resposta exibida usando seu próprio modelo e instruções. Esse é o comportamento esperado.
 
 ## Solução de problemas
 

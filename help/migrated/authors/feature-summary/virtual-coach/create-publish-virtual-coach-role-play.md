@@ -6,9 +6,9 @@ exl-id: f37e93ef-6d76-4b7c-b4c3-f3f8c57b143c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '4850'
+source-wordcount: '5730'
 ht-degree: 0%
 ---
 
@@ -147,6 +147,8 @@ Depois de preencher as informações relevantes, selecione **Salvar**.
 >[!NOTE]
 >
 >As alterações nas configurações personalizadas entrarão em vigor imediatamente para qualquer interpretação de função não publicada. Se você editar uma ação já publicada e atribuída aos alunos, republique-a para aplicar a personalidade atualizada às sessões futuras.
+>
+>Isso se aplica somente a configurações personalizadas. A pontuação de aprovação, os pesos do tópico, a taxa de conhecimento/estilo e a opção de upload da apresentação do aluno são bloqueadas depois que a interpretação de funções é publicada, portanto, editá-las e publicá-las novamente não pode alterá-las. Exiba [Configurações bloqueadas após a publicação](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obter mais informações.
 
 ## Configurar uma apresentação para sua simulação
 
@@ -167,6 +169,8 @@ Selecione **Permitir que os alunos carreguem sua própria apresentação** se qu
 
 >[!NOTE]
 >
+>A opção de upload da apresentação do aluno é bloqueada após a publicação. A opção Permitir que os alunos carreguem sua própria apresentação não pode ser alterada depois que a interpretação de papéis é publicada. As configurações de apresentação são bloqueadas na publicação para manter a experiência de aprendizado e os critérios de avaliação consistentes. Alterar essa opção depois criaria duas experiências diferentes: alguns alunos teriam usado apenas a apresentação padrão, enquanto outros poderiam carregar a própria apresentação. Os alunos estariam efetivamente concluindo versões diferentes da mesma avaliação, portanto, seu desempenho não poderia ser comparado de maneira justa. Também pode afetar a consistência com que a persona de IA fornece feedback, já que suas respostas podem ser calibradas para o conteúdo de apresentação esperado. Você deve carregar uma apresentação padrão antes de ativar essa opção para que cada aluno tenha pelo menos uma apresentação disponível, mesmo que não carregue a sua própria apresentação. Exiba [Configurações bloqueadas após a publicação](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obter mais informações.
+>
 >Certifique-se de que qualquer apresentação que você enviar esteja acessível. Use contraste de cores suficiente, inclua texto alternativo para imagens e evite conteúdos que dependam apenas da cor para transmitir significado.
 
 ## Configurar a persona de IA
@@ -184,7 +188,7 @@ Duas guias estão disponíveis: **Pessoas do Sistema** e **Pessoas Personalizada
 ![](/help/migrated/authors/feature-summary/assets/virtual_coach4.png)
 *Reutilize uma persona personalizada de uma interpretação anterior em vez de criar uma nova do zero.*
 
-Você pode reutilizar uma pessoa de duas maneiras: edite seus detalhes diretamente para transformá-la em uma pessoa diferente ou selecione **Duplicar** para criar uma cópia e alterar os detalhes da cópia. Para ver ambas as opções, selecione o ícone de reticências verticais (**&#x200B;**) que aparece no canto superior direito da imagem de uma pessoa quando você passa o mouse sobre ela ou a seleciona.
+Você pode reutilizar uma pessoa de duas maneiras: edite seus detalhes diretamente para transformá-la em uma pessoa diferente ou selecione **Duplicar** para criar uma cópia e alterar os detalhes da cópia. Para ver ambas as opções, selecione o ícone de reticências verticais (****) que aparece no canto superior direito da imagem de uma pessoa quando você passa o mouse sobre ela ou a seleciona.
 
 ### Configurar detalhes e personalidade pessoais
 
@@ -277,6 +281,10 @@ Cada linha na tabela de tópicos representa uma área de conversa obrigatória:
 | Link útil | Um URL opcional mostrado na página de análise do aluno ao lado dos critérios de avaliação |
 | Criar ou Interromper | Quando ativada, se o aluno não abordar este tópico, a pontuação final da simulação é 0, independentemente do desempenho em outros tópicos |
 
+>[!NOTE]
+>
+>As espessuras do tópico são bloqueadas após a publicação. A porcentagem atribuída a cada tópico de avaliação (por exemplo, Tratamento de objeções = 25% e Conhecimento do produto = 30%) deve totalizar 100%. As espessuras de tópico determinam diretamente como as pontuações são calculadas. Alterá-los após a publicação significaria que os alunos mais antigos eram pontuados em critérios diferentes dos alunos mais recentes. Os dados históricos de desempenho deixariam de ser comparáveis e as avaliações concluídas poderiam ser invalidadas. Exiba [Configurações bloqueadas após a publicação](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obter mais informações.
+
 ![](/help/migrated/authors/feature-summary/assets/virtual_coach6.png)
 *Cada linha de tópico define o que avaliar, quanto vale e se é necessário passar.*
 
@@ -286,7 +294,7 @@ Cada linha na tabela de tópicos representa uma área de conversa obrigatória:
 2. Selecione **Adicionar tópico**. Uma nova linha aparece com campos vazios.
 3. Insira o nome do tópico no campo **Tópico**. Use um rótulo curto e descritivo que reflita a área de conversa, por exemplo, `Opening and Rapport`, `Handling Objections` ou `Agreeing Next Steps`.
 4. Insira as diretrizes de avaliação no campo **Diretrizes de avaliação**. Escreva-os como uma declaração de conclusão começando com “Para abordar esse tópico com sucesso, o aluno precisa...”
-5. Insira uma porcentagem no campo **Peso**. Distribua pesos em todos os tópicos para que o total seja igual a 100%.
+5. Insira uma porcentagem no campo **Peso**. Distribua pesos em todos os tópicos para que o total seja igual a 100%. Os pesos são bloqueados depois que a interpretação de função é publicada.
 6. Opcionalmente, selecione **Clique para adicionar vídeo** para anexar um vídeo de exemplo ou **Clique para adicionar URL** para anexar um link útil, como um artigo da base de dados de conhecimento ou um produto de página única.
 7. Opcionalmente, habilite **Criar ou Interromper** para tópicos não negociáveis.
 8. Repita para cada tópico que deseja incluir e selecione **Concluído**.
@@ -295,7 +303,7 @@ Cada linha na tabela de tópicos representa uma área de conversa obrigatória:
 
 - Para editar qualquer campo em uma linha de tópico existente, selecione o campo diretamente e atualize o texto ou o valor.
 - Para regenerar as diretrizes de avaliação usando IA com base na sua personalidade e contexto, selecione o ícone de atualização (**↻**) na célula **Diretrizes de avaliação**.
-- Para remover um tópico, selecione o menu de opções (**&#x200B;**) no final da linha e selecione **Excluir tópico**.
+- Para remover um tópico, selecione o menu de opções (****) no final da linha e selecione **Excluir tópico**.
 - Para duplicar um tópico e usá-lo como base para outro semelhante, selecione **Duplicar tópico** no mesmo menu.
 
 ### Diretrizes para escrever tópicos eficazes
@@ -348,6 +356,10 @@ Ao gravar um vídeo de acordo com as práticas recomendadas, descreva cada açã
 >
 >Para avaliações formais, uma pontuação de aprovação de 75 a 80 é típica. Para desempenhos de função no modo de prática, onde o objetivo é o desenvolvimento de habilidades em vez da certificação, considere um limite inferior ou habilite o **Modo de prática**.
 
+>[!NOTE]
+>
+>**A pontuação de aprovação está bloqueada após a publicação**. É a pontuação mínima (por exemplo, 70%, 80% ou 90%) que um aluno deve obter para concluir a interpretação de papéis. Depois que os alunos começam a concluir a interpretação, alterar a pontuação de aprovação tornaria os dados de conclusão e os relatórios inconsistentes: os alunos que passaram em 70% seriam mantidos em um padrão diferente daqueles avaliados em 80%, portanto, as comparações de desempenho e o controle de conformidade não seriam mais confiáveis. Exiba [Configurações bloqueadas após a publicação](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obter mais informações.
+
 **Pesos de pontuação da IA** define quanto o componente Conhecimento (se o aluno abordou os tópicos necessários e forneceu informações precisas) e o componente Estilo (ritmo, clareza, palavras de preenchimento, comprimento da frase, energia) contribuem para a pontuação geral. Arraste o controle deslizante para ajustar o equilíbrio. Os dois valores sempre somam 100% e o padrão é Conhecimento 70% / Estilo 30%. Para obter orientação sobre como os alunos interpretam essas pontuações, consulte [entender seu relatório de desempenho de coach virtual](/help/migrated/learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md).
 
 | Tipo de cenário | Proporção recomendada | Motivo |
@@ -356,6 +368,10 @@ Ao gravar um vídeo de acordo com as práticas recomendadas, descreva cada açã
 | Ativação de vendas | 60% de conhecimento/40% de estilo | A entrega é tão importante quanto a mensagem nas conversas com os clientes |
 | Desenvolvimento de liderança | 70% de conhecimento/30% de estilo | Equilibrado — tanto o conteúdo quanto o tom são essenciais nas conversas das pessoas |
 | Coaching de comunicação | 40% de conhecimento/60% de estilo | O estilo é o objetivo de aprendizado principal |
+
+>[!NOTE]
+>
+>A taxa de conhecimento/estilo é bloqueada após a publicação. Essa é a divisão geral entre a pontuação baseada em conhecimento (o que o aluno diz) e a pontuação baseada em estilo (como ele diz), geralmente definida como porcentagens, como 70% de conhecimento / 30% de estilo. Assim como as espessuras dos tópicos, essa taxa molda fundamentalmente como a IA avalia o desempenho. Alterá-la mediria diferentes alunos com base em diferentes padrões, o que prejudica a análise comparativa e o rastreamento do progresso do aluno. Exiba [Configurações bloqueadas após a publicação](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obter mais informações.
 
 **Habilitar o Modo de Prática para alunos** permite que os alunos solicitem dicas durante a simulação para ajudá-los a se manter nos trilhos. Isso é útil para o aprendizado no estágio inicial. Quando habilitado, você pode definir o **Máximo de Dicas por Sessão** (padrão 5, ajustável de 1 a 10) e a duração da visibilidade da dica (padrão 30 segundos).
 
@@ -390,7 +406,45 @@ A **Penalidade de sessão curta** desestimula os alunos a encerrarem sessões mu
 
 **Habilitar legendas de IA pessoal** exibe em tela o texto do que a pessoa de IA está dizendo em tempo real. Ative essa opção para alunos com dificuldades de audição ou que estão praticando em um segundo idioma, em ambientes ruidosos ou em cenários em que a leitura das palavras exatas da pessoa seja importante para a compreensão de objeções sutis.
 
-## Publish, a interpretação de papéis da Virtual Coach
+## Configurações bloqueadas após a publicação {#settings-locked-after-publishing}
+
+Depois que uma interpretação é publicada, as quatro configurações abaixo são bloqueadas. Bloqueá-los mantém a pontuação, os dados de conclusão e os relatórios consistentes, para que cada aluno seja medido com base no mesmo padrão.
+
+### Pontuação de aprovação
+
+**O que é:** A pontuação mínima (por exemplo, 70%, 80% ou 90%) que um aluno deve atingir para concluir a interpretação de funções.
+
+**Por que está bloqueado:** assim que os alunos começam a concluir a interpretação de função, alterar a pontuação de aprovação tornaria os dados de conclusão e os relatórios inconsistentes. Os alunos aprovados em 70% seriam mantidos em um padrão diferente daqueles avaliados em 80%, portanto, as comparações de desempenho e o controle de conformidade não seriam mais confiáveis.
+
+### Espessuras do tópico
+
+****O que é:**** A porcentagem atribuída a cada tópico de avaliação (por exemplo, Tratamento de Objeção = 25% e Conhecimento do Produto = 30%). Todos os pesos de tópico devem totalizar 100%.
+
+**Por que está bloqueado:** os pesos de tópico determinam diretamente como as pontuações são calculadas. Alterá-los após a publicação significaria que os alunos mais antigos eram pontuados em critérios diferentes dos alunos mais recentes. Os dados históricos de desempenho deixariam de ser comparáveis e as avaliações concluídas poderiam ser invalidadas.
+
+### Taxa de conhecimento/estilo
+
+**O que é:** a divisão geral entre a pontuação baseada em conhecimento (o que o aluno diz) e a pontuação baseada em estilo (como ele diz), geralmente definida como porcentagens, como 70% de conhecimento / 30% de estilo.
+
+**Por que está bloqueado:** como espessuras de tópico, essa proporção molda fundamentalmente como a IA avalia o desempenho. Alterá-la mediria diferentes alunos com base em diferentes padrões, o que prejudica a análise comparativa e o rastreamento do progresso do aluno.
+
+### Permitir que os alunos carreguem sua própria apresentação
+
+**O que é:** uma opção nas Configurações de Apresentação de uma interpretação de função que permite que os alunos carreguem sua própria apresentação em vez de usarem a que você forneceu.
+
+**Por que está bloqueado:** as configurações de apresentação bloqueiam na publicação para manter a experiência de aprendizado e os critérios de avaliação consistentes. Alterar essa opção depois criaria duas experiências diferentes: alguns alunos teriam usado apenas a apresentação padrão, enquanto outros poderiam carregar suas próprias experiências. Os alunos estariam efetivamente concluindo versões diferentes da mesma avaliação, portanto, seu desempenho não poderia ser comparado de maneira justa. Também pode afetar a consistência com que a persona de IA fornece feedback, já que suas respostas podem ser calibradas para o conteúdo de apresentação esperado.
+
+>[!NOTE]
+>
+>Você deve carregar uma apresentação padrão antes de ativar esta opção. Dessa forma, cada aluno tem pelo menos uma apresentação disponível, mesmo que não faça upload da sua própria apresentação.
+>
+>Antes de selecionar o Publish, revise a pontuação de aprovação, os pesos do tópico, a taxa de conhecimento/estilo e a configuração de upload da apresentação do aluno. Essas quatro configurações não podem ser alteradas após a publicação da representação. Exiba [Configurações bloqueadas após a publicação](#settings-locked-after-publishing) para obter mais informações.
+
+### Publish, a interpretação de papéis da Virtual Coach
+
+>[!NOTE]
+>
+>Antes de selecionar o **Publish**, revise a pontuação de aprovação, os pesos do tópico, a taxa de Conhecimento/Estilo e a configuração de carregamento da apresentação do aluno. Essas quatro configurações não podem ser alteradas após a publicação da representação. Exiba [Configurações bloqueadas após a publicação](#settings-locked-after-publishing) para obter mais informações.
 
 Após configurar todas as seções, selecione **Publish**.
 
