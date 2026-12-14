@@ -1699,11 +1699,11 @@ Não. Eles leem dados de descoberta/consulta. Use a interface do administrador/a
 
 Continue desenvolvendo sua integração com estes recursos da Adobe Learning Manager:
 
-- [Manual do desenvolvedor: autenticação, modelos de API, parâmetros e exemplos](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
+- [Manual do desenvolvedor: autenticação, modelos de API, parâmetros e exemplos](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/integration/developer-manual).
 - [Referência da API do Swagger por região](#test-in-the-swagger-api-reference). Selecione a função que corresponde ao seu aplicativo.
-- [Adicionar e gerenciar usuários](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups).
-- [Configurar catálogos e compartilhamento](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/catalogs).
-- [Criar cursos e configurar instâncias](https://experienceleague.adobe.com/en/docs/learning-manager/using/authors/courses).
-- [Configurar gamificação](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/gamification).
+- [Adicionar e gerenciar usuários](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/admin/user-management/add-users-user-groups).
+- [Configurar catálogos e compartilhamento](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/admin/catalogs).
+- [Criar cursos e configurar instâncias](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/authors/courses).
+- [Configurar gamificação](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/admin/gamification).
 
 Em caso de erro persistente, entre em contato com o suporte da Adobe Learning Manager com o ponto de extremidade, as IDs de conta/registro afetadas, o status da resposta e os detalhes do erro ocultado. Nunca inclua tokens de acesso ou segredos de cliente.

@@ -165,7 +165,7 @@ Para um teste de módulo mapeado simples, use a [carga de conclusão](#complete-
 
 Os `result.response` opcionais, os metadados descritivos e as extensões personalizadas permanecem úteis nas instruções recuperadas mesmo quando não são renderizados como colunas de transcrição dedicadas. Não prometa que cada chave personalizada se tornará uma interface do usuário do ALM ou uma coluna de relatório separada.
 
-Consulte [xAPI no Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/xapi) para a configuração do produto e o fluxo de trabalho de relatório.
+Consulte [xAPI no Learning Manager](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/admin/xapi) para a configuração do produto e o fluxo de trabalho de relatório.
 
 ## Autenticação, regiões e cabeçalhos de solicitação
 
@@ -2579,9 +2579,9 @@ Não. Omitir ou esvaziar stateId seleciona a exclusão da coleção para o Agent
 
 ## Recursos adicionais
 
-- [Configuração e relatórios da xAPI do ALM](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/xapi).
+- [Configuração e relatórios da xAPI do ALM](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/admin/xapi).
 - [Conceitos de Perfil de Estado e de Atividade](https://xapi.com/blog/deep-dive-state-activity/), com regras de UUID/atualização de Estado específicas do ALM explicadas neste guia.
-- [Manual do Desenvolvedor do ALM](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual), para o registro do aplicativo e a família separada de API v2.
+- [Manual do Desenvolvedor do ALM](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/integration/developer-manual), para o registro do aplicativo e a família separada de API v2.
 - [xAPI.com](https://xapi.com/) e [Visão geral do desenvolvedor](https://xapi.com/developer-overview/).
 - [Instruções 101](https://xapi.com/statements-101/).
 - [Definições de atividade](https://xapi.com/deep-dive-activity/).

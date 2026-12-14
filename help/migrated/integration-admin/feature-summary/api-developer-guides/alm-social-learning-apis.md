@@ -6568,7 +6568,7 @@ O administrador de integração gerencia concessões e autorizações de aplicat
 
 ## Recursos adicionais
 
-- [Manual do desenvolvedor](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [Configurações e moderação do Aprendizado Social do Administrador](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/social-learning-configurations-as-an-admin)
-- [Experiência do aluno de aprendizado social](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/social-learning-web-user)
+- [Manual do desenvolvedor](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/integration/developer-manual)
+- [Configurações e moderação do Aprendizado Social do Administrador](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/admin/social-learning-configurations-as-an-admin)
+- [Experiência do aluno de aprendizado social](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/learner/social-learning-web-user)
 - [Escolha a referência da API da região da conta](#api-reference)

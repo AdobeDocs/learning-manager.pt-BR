@@ -127,7 +127,7 @@ Cada operação publica uma taxa com suporte de **15 solicitações por minuto**
 
 ### Configurar a experiência de recomendação
 
-Siga o [Recommendations no Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) para o fluxo de trabalho de configuração de conta.
+Siga o [Recommendations no Adobe Learning Manager](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) para o fluxo de trabalho de configuração de conta.
 
 1. **Administrador:** abra o Recommendations no aplicativo do administrador. Use o fluxo de trabalho Atualizar e continuar onde aplicável e, em seguida, configure o produto, a função e os critérios de nível necessários para a conta.
 2. **Administrador:** adicione os valores de critérios pretendidos e revise seu status ativo. A configuração do produto documentada começa com pelo menos dois produtos. Isso é diferente do requisito de POST do aluno de pelo menos uma escolha por família ativada; siga o fluxo de trabalho de configuração de critérios de função da conta para valores de função.
@@ -2012,9 +2012,9 @@ Procure o status de sucesso listado para a operação neste guia: POST/PATCH de 
 
 | Recurso | O que ele abrange |
 | --- | --- |
-| [Manual do Desenvolvedor do Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual) | Registro de aplicativos, permissões OAuth, convenções de API e fluxos de trabalho gerais de desenvolvedor |
-| [Recommendations no Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) | Configuração do administrador, preparação de dados, ativação, mapeamentos do autor e fluxos de trabalho de recomendação do aluno |
-| [Visão geral de recomendação baseada em IA](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/ai-based-recommendations) | Informações gerais sobre a experiência de recomendação de IA; use a configuração de conta apropriada para os fluxos de trabalho baseados em critérios neste guia |
+| [Manual do Desenvolvedor do Adobe Learning Manager](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/integration/developer-manual) | Registro de aplicativos, permissões OAuth, convenções de API e fluxos de trabalho gerais de desenvolvedor |
+| [Recommendations no Adobe Learning Manager](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) | Configuração do administrador, preparação de dados, ativação, mapeamentos do autor e fluxos de trabalho de recomendação do aluno |
+| [Visão geral de recomendação baseada em IA](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/admin/ai-based-recommendations) | Informações gerais sobre a experiência de recomendação de IA; use a configuração de conta apropriada para os fluxos de trabalho baseados em critérios neste guia |
 | [Referência à API do Swagger dos EUA](https://learningmanager.adobe.com/docs/primeapi/v2/) | Escolha o aluno para essas oito operações; use o host dos EUA apenas para uma conta atribuída a essa região |
 | [Referência à API do EU Swagger](https://learningmanagereu.adobe.com/docs/primeapi/v2/) | Seletor de função regional e referência de ponto de extremidade para uma conta da UE |
 | [Referência da API do Swagger APAC](https://learningmanagerapac.adobe.com/docs/primeapi/v2/) | Seletor de função regional e referência de ponto de extremidade para uma conta APAC |

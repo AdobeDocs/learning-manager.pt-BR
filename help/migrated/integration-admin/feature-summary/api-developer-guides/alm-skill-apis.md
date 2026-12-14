@@ -1411,11 +1411,11 @@ A API informa registros ausentes como HTTP 400 com `code` `OBJECT_DOESNT_EXIST`.
 
 Continue desenvolvendo sua integração com estes recursos da Adobe Learning Manager:
 
-- [Manual do desenvolvedor: autenticação, modelos de API, parâmetros e exemplos](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
+- [Manual do desenvolvedor: autenticação, modelos de API, parâmetros e exemplos](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/integration/developer-manual).
 - [Referência da API do Swagger por região](#test-in-the-swagger-api-reference). Selecione a função que corresponde ao seu aplicativo.
-- [Criar e modificar habilidades e níveis](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/skills-levels).
-- [Habilidades e níveis para alunos](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/skills-levels).
-- [Importe habilidades de fontes externas](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/import-skills-external-sources).
-- [Não é possível obter uma habilidade após concluir um curso](https://experienceleague.adobe.com/en/docs/learning-manager/using/knowledge-base/skill-not-achieved).
+- [Criar e modificar habilidades e níveis](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/admin/skills-levels).
+- [Habilidades e níveis para alunos](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/learner/skills-levels).
+- [Importe habilidades de fontes externas](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/admin/import-skills-external-sources).
+- [Não é possível obter uma habilidade após concluir um curso](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/knowledge-base/skill-not-achieved).
 
 Em caso de erro persistente, entre em contato com o suporte da Adobe Learning Manager com o ponto de extremidade, as IDs de conta e registro afetadas, o status da resposta e os detalhes do erro ocultado. Nunca inclua tokens de acesso ou segredos de cliente.

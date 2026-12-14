@@ -1433,7 +1433,7 @@ Não. Inspect o título real, o código/errorId e source.info. Algumas falhas in
 ## &#x200B;17. Recursos adicionais
 
 - [Escolha a referência da API Swagger dos EUA, da União Europeia ou da APAC](#test-in-the-swagger-api-reference).
-- [Manual do Desenvolvedor do Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
-- [Guia do Usuário do Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/user-guide).
+- [Manual do Desenvolvedor do Adobe Learning Manager](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/integration/developer-manual).
+- [Guia do Usuário do Adobe Learning Manager](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/user-guide).
 
 Use a referência regional para o host atribuído da conta. Selecionar Função altera a exibição da API, não as permissões do aplicativo. Mantenha os tokens e dados pessoais fora do URL de solicitação, Curl e exemplos de resposta compartilhados.

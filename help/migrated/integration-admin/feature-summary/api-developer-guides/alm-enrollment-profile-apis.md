@@ -1404,9 +1404,9 @@ Não. Uma ID de perfil numérico sem associação correspondente pode produzir u
 
 ## Recursos adicionais
 
-- [Manual do desenvolvedor do Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [Adicionar e gerenciar usuários, incluindo perfis de registro externos](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups)
-- [Resolver conflitos de registro de usuário externo](https://experienceleague.adobe.com/en/docs/learning-manager/using/knowledge-base/register-issue-external-user)
+- [Manual do desenvolvedor do Adobe Learning Manager](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/integration/developer-manual)
+- [Adicionar e gerenciar usuários, incluindo perfis de registro externos](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/admin/user-management/add-users-user-groups)
+- [Resolver conflitos de registro de usuário externo](https://experienceleague.adobe.com/pt-br/docs/learning-manager/using/knowledge-base/register-issue-external-user)
 - [Escolha sua referência de API regional do Swagger e teste uma operação](#test-in-the-swagger-api-reference)
 
 Use as configurações de usuário externo do administrador para tarefas de perfil e associação e as configurações do aplicativo do administrador de integração para concessões e tokens OAuth. Use a referência de API de usuário separada para operações adicionais de gerenciamento de usuários; não considere que esses endpoints de perfil herdem seus parâmetros ou permissões.
