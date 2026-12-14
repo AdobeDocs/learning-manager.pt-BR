@@ -1637,7 +1637,7 @@ Não. Envie um objeto JSON simples com texto de nível superior, usando Content-
 Não com esta operação de canal. Recupera os primeiros 20 comentários fixos no deslocamento 0 e não expõe nenhum parâmetro de paginação ou classificação. Use a seção Iniciar discussão do vídeo do aluno para confirmar um comentário fora desse primeiro resultado; não infere que ele não foi publicado.
 
 **Por que o [limite]=20 de página falha quando o limite de canal oferece suporte a 500?**
-Esses pontos de extremidade usam o limite simples, não o limite de página[1}. ]O nome da página [...] não controla a página e pode disparar um erro separado de Limite de páginas excedido. Remova-o e envie limit=20 ou outro valor simples compatível.
+Esses pontos de extremidade usam o limite simples, não o limite de página[1&rbrace;. ]O nome da página [...] não controla a página e pode disparar um erro separado de Limite de páginas excedido. Remova-o e envie limit=20 ou outro valor simples compatível.
 
 **Posso solicitar apenas canais inscritos ou apenas gravações curtidas com um filtro?**
 Não há filtro compatível para essas exibições. Compilar Inscrito a partir dos valores isSubscribed e Liked comparando meta.likedPostIds com os valores attributes.postId de gravação disponíveis. A lista de IDs vinculados é mais ampla do que as gravações de canal e não é uma verificação de permissão.

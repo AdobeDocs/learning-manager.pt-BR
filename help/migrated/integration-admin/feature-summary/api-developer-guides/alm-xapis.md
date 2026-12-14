@@ -2261,7 +2261,7 @@ Cada condição abaixo aponta para um procedimento ordenado com o proprietário 
 
 | Condição | HTTP/status ou mensagem disponível | Procedimento ordenado |
 | --- | --- | --- |
-| Autorização ausente, expirada ou não aprovada | 401; uma falha na concessão pode dizer `Approved scopes doesn't have permission to access this resource`. | [Autenticação e permissões do ](#authentication-and-permissions).1. |
+| Autorização ausente, expirada ou não aprovada | 401; uma falha na concessão pode dizer `Approved scopes doesn't have permission to access this resource`. | [Autenticação e permissões do &#x200B;](#authentication-and-permissions).1. |
 | Versão xAPI incorreta ou cabeçalho obrigatório ausente | 400, possivelmente corpo vazio. | [Formato de solicitação 15.2](#headers-query-values-and-json). |
 | Chave de consulta desconhecida, parâmetro de página/inclusão/classificação v2 ou filtros de ID única incompatíveis | 400, possivelmente corpo vazio. | [Formato de solicitação 15.2](#headers-query-values-and-json). |
 | JSON malformado, tipo de valor incorreto, chave de extensão inválida, marca de idioma, pontuação ou duração | 400, possivelmente corpo vazio. | [Formato de solicitação 15.2](#headers-query-values-and-json). |
