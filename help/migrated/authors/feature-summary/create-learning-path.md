@@ -3,7 +3,7 @@ description: Saiba como os autores criam um caminho de aprendizado no aplicativo
 jcr-language: en_us
 title: IU de criação de LP
 exl-id: 5b957eb9-c1ed-4d9a-adee-a886f96977dc
-source-git-commit: 50de25139d7095c930f785bcb8fb6ac2c0b68774
+source-git-commit: bd2dd26307914a7e3317c8e8ba859a8a3d40503d
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 0%
@@ -38,7 +38,7 @@ Um autor pode criar um caminho de aprendizado para os alunos consumirem. Para cr
 
    >[!NOTE]
    >
-   > A qualquer momento antes de salvar, você pode adicionar um novo idioma selecionando a guia **Adicionar Novo Idioma**, selecionando um idioma na lista e selecionando **Salvar**. Inglês é o idioma padrão.
+   >A qualquer momento antes de salvar, você pode adicionar um novo idioma selecionando a guia **Adicionar Novo Idioma**, selecionando um idioma na lista e selecionando **Salvar**. Inglês é o idioma padrão.
 
    ![](assets/lp_auth2.png)
 
