@@ -3,9 +3,9 @@ description: Configure o servidor MCP (Model Context Protocol) uma vez para sua 
 jcr-language: en_us
 title: Configurar o servidor Adobe Learning Manager MCP
 exl-id: b5d2c08e-a11e-4f55-9ba5-a652a9575678
-source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
+source-git-commit: a4a64151456fda9f995ce148b0c9142ea06b6736
 workflow-type: tm+mt
-source-wordcount: '2173'
+source-wordcount: '2193'
 ht-degree: 1%
 ---
 
@@ -62,6 +62,11 @@ Registre o domínio de cada assistente de IA que você planeja conectar.
 Um servidor MCP pode atender vários assistentes de IA se você listar todos os seus domínios de redirecionamento. Para revogar o acesso de um assistente sem afetar os outros, crie um servidor MCP separado para cada um. Todos os servidores usam o mesmo URL de servidor MCP.
 
 Você precisa apenas da URL do servidor MCP. Claude e ChatGPT descobrem automaticamente os endpoints OAuth do Learning Manager. Para configuração manual, exiba [endpoints OAuth para o servidor MCP do Learning Manager](#oauth-endpoints-reference).
+
+>[!AVAILABILITY]
+>
+>Clientes de IA compatíveis: o servidor Adobe Learning Manager MCP é compatível com ChatGPT e Claude. O Microsoft 365 Copilot não é compatível.
+
 
 ## Conectar o cliente MCP
 
@@ -211,7 +216,7 @@ As conversas iniciadas por meio de answer_learning_content_question aparecem no 
 
 ## Limites
 
-| **Limite** | Valor **1&rbrace;** |
+| **Limite** | Valor **1}** |
 |----|----|
 | Resultados por página (pesquisa e inscrições) | Até dez. Use o cursor retornado para mais páginas. |
 | taxa de answer_learning_content_question | 10 solicitações por minuto por aluno (intermitência de 5), com no máximo 2 em andamento de uma só vez |
@@ -222,13 +227,13 @@ As conversas iniciadas por meio de answer_learning_content_question aparecem no 
 
 Claude e ChatGPT descobrem isso automaticamente. Eles estão listados aqui para clientes ou proxies que precisam inseri-los manualmente. Substitua \[alm-host\] pelo host no URL do servidor MCP (seu host de região ou domínio personalizado do ALM).
 
-| Valor **1&rbrace;** | **URL** |
+| Valor **1}** | **URL** |
 |----|----|
 | URL do servidor MCP | [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp) |
 | URL de autorização | [https://\[alm-host\]/oauth/o/authorize](https://[alm-host]/oauth/o/authorize) |
 | URL do token | [https://\[alm-host\]/oauth/token](https://[alm-host]/oauth/token) |
 | Atualizar URL | [https://\[alm-host\]/oauth/token/refresh](https://[alm-host]/oauth/token/refresh) |
-| Base do servidor de autorização | &lbrack;https://\[alm-host](https://[alm-host)\] |
+| Base do servidor de autorização | [https://\[alm-host\]](https://[alm-host]) |
 | Recurso | [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp) |
 | Escopo | aluno:write |
 
