@@ -216,7 +216,7 @@ As conversas iniciadas por meio de answer_learning_content_question aparecem no 
 
 ## Limites
 
-| **Limite** | Valor **1}** |
+| **Limite** | Valor **1&rbrace;** |
 |----|----|
 | Resultados por página (pesquisa e inscrições) | Até dez. Use o cursor retornado para mais páginas. |
 | taxa de answer_learning_content_question | 10 solicitações por minuto por aluno (intermitência de 5), com no máximo 2 em andamento de uma só vez |
@@ -227,7 +227,7 @@ As conversas iniciadas por meio de answer_learning_content_question aparecem no 
 
 Claude e ChatGPT descobrem isso automaticamente. Eles estão listados aqui para clientes ou proxies que precisam inseri-los manualmente. Substitua \[alm-host\] pelo host no URL do servidor MCP (seu host de região ou domínio personalizado do ALM).
 
-| Valor **1}** | **URL** |
+| Valor **1&rbrace;** | **URL** |
 |----|----|
 | URL do servidor MCP | [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp) |
 | URL de autorização | [https://\[alm-host\]/oauth/o/authorize](https://[alm-host]/oauth/o/authorize) |
